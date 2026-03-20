@@ -1,0 +1,15 @@
+{
+  "name": "vantum",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --workspace=@vantum/backend & npm run dev --workspace=@vantum/frontend & wait",
+    "build": "npm run build --workspace=@vantum/shared && npm run build --workspace=@vantum/backend && npm run build --workspace=@vantum/frontend",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "workspaces": [
+    "shared",
+    "backend",
+    "frontend"
+  ]
+}
